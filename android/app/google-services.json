@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "436096574148",
+    "project_id": "founder-family-shoutouts",
+    "storage_bucket": "founder-family-shoutouts.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:436096574148:android:9f4e9a85bf9c1c1a8d5f91",
+        "android_client_info": {
+          "package_name": "com.example.founder_familyshoutouts"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDbGMn-NTJbM5rO2BmEblbkSIVhxF9LyK8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
