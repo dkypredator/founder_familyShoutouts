@@ -1,16 +1,15 @@
-# founder_familyshoutouts
+# Founder Family Shoutouts
 
-A new Flutter project.
+A simple Flutter + Firebase app that lets members of the **AOM Founder Family** post and view community shoutouts.  
+Built as part of the [APP001] Junior Developer Challenge.
 
-## Getting Started
+# Features
+- Post a short text shoutout to Firebase Firestore.
+- Instantly view shoutouts from all users in a live list.
+- Minimal UI with emojis and community feel.
 
-This project is a starting point for a Flutter application.
+# Tech Stack
+- Flutter (frontend framework)
+- Firebase Firestore (real-time database)
+- Firebase Core (manual initialization, no FlutterFire CLI)
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
